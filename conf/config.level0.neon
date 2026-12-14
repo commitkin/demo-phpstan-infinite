@@ -1,0 +1,24 @@
+parameters:
+	customRulesetUsed: false
+
+autowiredAttributeServices:
+	# registers rules with #[RegisteredRule] attribute
+	level: 0
+
+conditionalTags:
+	PHPStan\Rules\InternalTag\RestrictedInternalClassConstantUsageExtension:
+		phpstan.restrictedClassConstantUsageExtension: %featureToggles.internalTag%
+	PHPStan\Rules\InternalTag\RestrictedInternalClassNameUsageExtension:
+		phpstan.restrictedClassNameUsageExtension: %featureToggles.internalTag%
+	PHPStan\Rules\InternalTag\RestrictedInternalFunctionUsageExtension:
+		phpstan.restrictedFunctionUsageExtension: %featureToggles.internalTag%
+
+services:
+	-
+		class: PHPStan\Rules\InternalTag\RestrictedInternalClassConstantUsageExtension
+
+	-
+		class: PHPStan\Rules\InternalTag\RestrictedInternalClassNameUsageExtension
+
+	-
+		class: PHPStan\Rules\InternalTag\RestrictedInternalFunctionUsageExtension

@@ -1,0 +1,9 @@
+includes:
+	- config.level8.neon
+
+parameters:
+	checkExplicitMixed: true
+
+autowiredAttributeServices:
+	# registers rules with #[RegisteredRule] attribute
+	level: 9

@@ -1,0 +1,9 @@
+includes:
+	- config.level2.neon
+
+autowiredAttributeServices:
+	# registers rules with #[RegisteredRule] attribute
+	level: 3
+
+parameters:
+	checkPhpDocMethodSignatures: true

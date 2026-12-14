@@ -1,0 +1,8 @@
+{
+    "name": "phpstan/phpstan",
+    "description": "PHPStan from the phpstan-src 2.3.x branch for the Commitkin CBOR replay",
+    "license": "MIT",
+    "version": "2.3.x-dev",
+    "require": {"php": "^8.2"},
+    "bin": ["bin/phpstan"]
+}
