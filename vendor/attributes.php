@@ -545,2440 +545,2450 @@
     105 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\PathinfoFunctionDynamicReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\FloatClassFunctionReturnTypeExtension',
     ),
     106 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\StrPadFunctionReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\PathinfoFunctionDynamicReturnTypeExtension',
     ),
     107 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\StatDynamicReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\StrPadFunctionReturnTypeExtension',
     ),
     108 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\ArrayChunkFunctionThrowTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\StatDynamicReturnTypeExtension',
     ),
     109 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\MinMaxFunctionThrowTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\ArrayChunkFunctionThrowTypeExtension',
     ),
     110 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\ArrayFirstLastDynamicReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\MinMaxFunctionThrowTypeExtension',
     ),
     111 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\AbsFunctionDynamicReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\ArrayFirstLastDynamicReturnTypeExtension',
     ),
     112 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\ClosureFromCallableDynamicReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\AbsFunctionDynamicReturnTypeExtension',
     ),
     113 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\ConstantFunctionReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\ClosureFromCallableDynamicReturnTypeExtension',
     ),
     114 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\IntdivThrowTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\ConstantFunctionReturnTypeExtension',
     ),
     115 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\DefineConstantTypeSpecifyingExtension',
+      1 => 'PHPStan\\Type\\Php\\IntdivThrowTypeExtension',
     ),
     116 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\ArrayKeysFunctionDynamicReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\DefineConstantTypeSpecifyingExtension',
     ),
     117 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\BackedEnumFromMethodDynamicReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\ArrayKeysFunctionDynamicReturnTypeExtension',
     ),
     118 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\PregMatchTypeSpecifyingExtension',
+      1 => 'PHPStan\\Type\\Php\\BackedEnumFromMethodDynamicReturnTypeExtension',
     ),
     119 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\RegexArrayShapeMatcher',
+      1 => 'PHPStan\\Type\\Php\\PregMatchTypeSpecifyingExtension',
     ),
     120 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\FilterInputDynamicReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\RegexArrayShapeMatcher',
     ),
     121 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\SscanfFunctionDynamicReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\FilterInputDynamicReturnTypeExtension',
     ),
     122 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\DomDocumentCreateElementDynamicThrowTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\SscanfFunctionDynamicReturnTypeExtension',
     ),
     123 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\ArrayCombineFunctionThrowTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\DomDocumentCreateElementDynamicThrowTypeExtension',
     ),
     124 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\ArgumentBasedFunctionReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\ArrayCombineFunctionThrowTypeExtension',
     ),
     125 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\NonEmptyStringFunctionsReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\ArgumentBasedFunctionReturnTypeExtension',
     ),
     126 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\StrShuffleFunctionReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\NonEmptyStringFunctionsReturnTypeExtension',
     ),
     127 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\DateTimeConstructorThrowTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\StrShuffleFunctionReturnTypeExtension',
     ),
     128 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\ArrayNextDynamicReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\DateTimeConstructorThrowTypeExtension',
     ),
     129 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\GetClassFunctionThrowTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\ArrayNextDynamicReturnTypeExtension',
     ),
     130 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\HighlightStringDynamicReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\GetClassFunctionThrowTypeExtension',
     ),
     131 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\PgResultStatusDynamicReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\HighlightStringDynamicReturnTypeExtension',
     ),
     132 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\SubstrDynamicReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\PgResultStatusDynamicReturnTypeExtension',
     ),
     133 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\ArrayChangeKeyCaseFunctionReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\SubstrDynamicReturnTypeExtension',
     ),
     134 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\ArrayShiftFunctionReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\ArrayChangeKeyCaseFunctionReturnTypeExtension',
     ),
     135 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\DateTimeModifyMethodThrowTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\ArrayShiftFunctionReturnTypeExtension',
     ),
     136 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\VersionCompareFunctionDynamicThrowTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\DateTimeModifyMethodThrowTypeExtension',
     ),
     137 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\ArrayFilterFunctionReturnTypeHelper',
+      1 => 'PHPStan\\Type\\Php\\VersionCompareFunctionDynamicThrowTypeExtension',
     ),
     138 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\ImplodeFunctionReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\ArrayFilterFunctionReturnTypeHelper',
     ),
     139 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\FunctionExistsFunctionTypeSpecifyingExtension',
+      1 => 'PHPStan\\Type\\Php\\ImplodeFunctionReturnTypeExtension',
     ),
     140 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\OpensslCipherFunctionsReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\FunctionExistsFunctionTypeSpecifyingExtension',
     ),
     141 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\ExplodeFunctionDynamicReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\OpensslCipherFunctionsReturnTypeExtension',
     ),
     142 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\ArrayCountValuesDynamicReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\ExplodeFunctionDynamicReturnTypeExtension',
     ),
     143 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\ArrayFilterFunctionReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\ArrayCountValuesDynamicReturnTypeExtension',
     ),
     144 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\TrimFunctionDynamicReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\ArrayFilterFunctionReturnTypeExtension',
     ),
     145 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\PregFilterFunctionReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\TrimFunctionDynamicReturnTypeExtension',
     ),
     146 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\PowFunctionReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\PregFilterFunctionReturnTypeExtension',
     ),
     147 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\ArrayFillFunctionReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\PowFunctionReturnTypeExtension',
     ),
     148 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\ArrayMergeFunctionDynamicReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\ArrayFillFunctionReturnTypeExtension',
     ),
     149 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\GetCalledClassDynamicReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\ArrayMergeFunctionDynamicReturnTypeExtension',
     ),
     150 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\PregReplaceCallbackClosureTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\GetCalledClassDynamicReturnTypeExtension',
     ),
     151 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\LocaltimeFunctionDynamicReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\PregReplaceCallbackClosureTypeExtension',
     ),
     152 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\ArrayReduceFunctionReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\LocaltimeFunctionDynamicReturnTypeExtension',
     ),
     153 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\ArrayMapFunctionReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\ArrayReduceFunctionReturnTypeExtension',
     ),
     154 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\CurlGetinfoFunctionDynamicReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\ArrayMapFunctionReturnTypeExtension',
     ),
     155 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\ArrayValuesFunctionDynamicReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\CurlGetinfoFunctionDynamicReturnTypeExtension',
     ),
     156 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\GmpUnaryOperatorTypeSpecifyingExtension',
+      1 => 'PHPStan\\Type\\Php\\ArrayValuesFunctionDynamicReturnTypeExtension',
     ),
     157 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\DateTimeDynamicReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\GmpUnaryOperatorTypeSpecifyingExtension',
     ),
     158 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\PDOConnectReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\DateTimeDynamicReturnTypeExtension',
     ),
     159 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\DateTimeCreateDynamicReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\PDOConnectReturnTypeExtension',
     ),
     160 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\RangeFunctionReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\DateTimeCreateDynamicReturnTypeExtension',
     ),
     161 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\ArrayWalkParameterClosureTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\RangeFunctionReturnTypeExtension',
     ),
     162 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\ArrayFindFunctionReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\ArrayWalkParameterClosureTypeExtension',
     ),
     163 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\RoundFunctionThrowTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\ArrayFindFunctionReturnTypeExtension',
     ),
     164 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\PgLastNoticeDynamicReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\RoundFunctionThrowTypeExtension',
     ),
     165 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\FilterVarDynamicReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\PgLastNoticeDynamicReturnTypeExtension',
     ),
     166 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\ArraySearchFunctionTypeSpecifyingExtension',
+      1 => 'PHPStan\\Type\\Php\\FilterVarDynamicReturnTypeExtension',
     ),
     167 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\PrintfFormatParser',
+      1 => 'PHPStan\\Type\\Php\\ArraySearchFunctionTypeSpecifyingExtension',
     ),
     168 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\ReflectionPropertyConstructorThrowTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\PrintfFormatParser',
     ),
     169 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\SetTypeFunctionTypeSpecifyingExtension',
+      1 => 'PHPStan\\Type\\Php\\ReflectionPropertyConstructorThrowTypeExtension',
     ),
     170 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\GetDefinedVarsFunctionReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\SetTypeFunctionTypeSpecifyingExtension',
     ),
     171 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\DateIntervalFormatDynamicReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\GetDefinedVarsFunctionReturnTypeExtension',
     ),
     172 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\MbSubstituteCharacterDynamicReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\DateIntervalFormatDynamicReturnTypeExtension',
     ),
     173 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\ArrayFillKeysFunctionReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\MbSubstituteCharacterDynamicReturnTypeExtension',
     ),
     174 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\ArrayKeyDynamicReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\ArrayFillKeysFunctionReturnTypeExtension',
     ),
     175 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\ArrayColumnHelper',
+      1 => 'PHPStan\\Type\\Php\\ArrayKeyDynamicReturnTypeExtension',
     ),
     176 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\DatePeriodConstructorReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\ArrayColumnHelper',
     ),
     177 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\ThrowableReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\DatePeriodConstructorReturnTypeExtension',
     ),
     178 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\MbStrlenFunctionReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\ThrowableReturnTypeExtension',
     ),
     179 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\ClassImplementsFunctionReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\MbStrlenFunctionReturnTypeExtension',
     ),
     180 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\FilterFunctionReturnTypeHelper',
+      1 => 'PHPStan\\Type\\Php\\ClassImplementsFunctionReturnTypeExtension',
     ),
     181 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\DateIntervalFormatReturnTypeHelper',
+      1 => 'PHPStan\\Type\\Php\\FilterFunctionReturnTypeHelper',
     ),
     182 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\MinMaxFunctionReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\DateIntervalFormatReturnTypeHelper',
     ),
     183 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\ClosureBindDynamicReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\MinMaxFunctionReturnTypeExtension',
     ),
     184 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\Base64DecodeDynamicFunctionReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\ClosureBindDynamicReturnTypeExtension',
     ),
     185 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\StrIncrementDecrementFunctionReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\Base64DecodeDynamicFunctionReturnTypeExtension',
     ),
     186 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\ParseUrlFunctionDynamicReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\StrIncrementDecrementFunctionReturnTypeExtension',
     ),
     187 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\LtrimFunctionReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\ParseUrlFunctionDynamicReturnTypeExtension',
     ),
     188 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\GettimeofdayDynamicFunctionReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\LtrimFunctionReturnTypeExtension',
     ),
     189 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\ArrayPadDynamicReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\GettimeofdayDynamicFunctionReturnTypeExtension',
     ),
     190 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\RoundFunctionReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\ArrayPadDynamicReturnTypeExtension',
     ),
     191 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\OpenSslEncryptParameterOutTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\RoundFunctionReturnTypeExtension',
     ),
     192 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\ArrayColumnFunctionReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\OpenSslEncryptParameterOutTypeExtension',
     ),
     193 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\IsAFunctionTypeSpecifyingHelper',
+      1 => 'PHPStan\\Type\\Php\\ArrayColumnFunctionReturnTypeExtension',
     ),
     194 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\OutputBufferingDynamicReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\IsAFunctionTypeSpecifyingHelper',
     ),
     195 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\ClosureBindToDynamicReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\OutputBufferingDynamicReturnTypeExtension',
     ),
     196 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\IniGetReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\ClosureBindToDynamicReturnTypeExtension',
     ),
     197 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\PrintfFunctionThrowTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\IniGetReturnTypeExtension',
     ),
     198 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\StrCaseFunctionsReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\PrintfFunctionThrowTypeExtension',
     ),
     199 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\ReflectionMethodConstructorThrowTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\StrCaseFunctionsReturnTypeExtension',
     ),
     200 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\ReplaceFunctionsDynamicReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\ReflectionMethodConstructorThrowTypeExtension',
     ),
     201 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\ArraySearchFunctionDynamicReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\ReplaceFunctionsDynamicReturnTypeExtension',
     ),
     202 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\IsCallableFunctionTypeSpecifyingExtension',
+      1 => 'PHPStan\\Type\\Php\\ArraySearchFunctionDynamicReturnTypeExtension',
     ),
     203 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\FilterVarArrayDynamicReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\IsCallableFunctionTypeSpecifyingExtension',
     ),
     204 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\StrSplitFunctionReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\FilterVarArrayDynamicReturnTypeExtension',
     ),
     205 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\StrTokFunctionReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\StrSplitFunctionReturnTypeExtension',
     ),
     206 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\ArrayObjectConstructorReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\StrTokFunctionReturnTypeExtension',
     ),
     207 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\StrWordCountFunctionDynamicReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\ArrayObjectConstructorReturnTypeExtension',
     ),
     208 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\StrlenFunctionReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\StrWordCountFunctionDynamicReturnTypeExtension',
     ),
     209 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\ArraySumFunctionDynamicReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\StrlenFunctionReturnTypeExtension',
     ),
     210 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\DateIntervalConstructorThrowTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\ArraySumFunctionDynamicReturnTypeExtension',
     ),
     211 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\SimpleXMLElementAsXMLMethodReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\DateIntervalConstructorThrowTypeExtension',
     ),
     212 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\UnserializeFunctionThrowTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\SimpleXMLElementAsXMLMethodReturnTypeExtension',
     ),
     213 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\HashFunctionsReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\UnserializeFunctionThrowTypeExtension',
     ),
     214 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\PregMatchParameterOutTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\FloatClassFunctionTypeSpecifyingExtension',
     ),
     215 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\MicrotimeFunctionReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\HashFunctionsReturnTypeExtension',
     ),
     216 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\DioStatDynamicFunctionReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\PregMatchParameterOutTypeExtension',
     ),
     217 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\DateTimeZoneConstructorThrowTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\MicrotimeFunctionReturnTypeExtension',
     ),
     218 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\ReflectionClassConstantConstructorThrowTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\DioStatDynamicFunctionReturnTypeExtension',
     ),
     219 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\StrrevFunctionReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\DateTimeZoneConstructorThrowTypeExtension',
     ),
     220 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\ArrayRandFunctionReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\ReflectionClassConstantConstructorThrowTypeExtension',
     ),
     221 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\DateFunctionReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\StrrevFunctionReturnTypeExtension',
     ),
     222 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\IntdivFunctionReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\ArrayRandFunctionReturnTypeExtension',
     ),
     223 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\IdateFunctionReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\DateFunctionReturnTypeExtension',
     ),
     224 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\GetParentClassDynamicFunctionReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\IntdivFunctionReturnTypeExtension',
     ),
     225 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\ReflectionClassIsSubclassOfTypeSpecifyingExtension',
+      1 => 'PHPStan\\Type\\Php\\IdateFunctionReturnTypeExtension',
     ),
     226 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\SimpleXMLElementClassPropertyReflectionExtension',
+      1 => 'PHPStan\\Type\\Php\\GetParentClassDynamicFunctionReturnTypeExtension',
     ),
     227 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\StrtotimeFunctionReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\ReflectionClassIsSubclassOfTypeSpecifyingExtension',
     ),
     228 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\StrvalFamilyFunctionReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\SimpleXMLElementClassPropertyReflectionExtension',
     ),
     229 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\PgDmlDynamicReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\StrtotimeFunctionReturnTypeExtension',
     ),
     230 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\StrlenFunctionTypeSpecifyingExtension',
+      1 => 'PHPStan\\Type\\Php\\StrvalFamilyFunctionReturnTypeExtension',
     ),
     231 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\DsMapDynamicMethodThrowTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\PgDmlDynamicReturnTypeExtension',
     ),
     232 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\AssertThrowTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\StrlenFunctionTypeSpecifyingExtension',
     ),
     233 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\TriggerErrorFunctionThrowTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\DsMapDynamicMethodThrowTypeExtension',
     ),
     234 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\ArrayReverseFunctionReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\AssertThrowTypeExtension',
     ),
     235 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\OpenSslCipherMethodsProvider',
+      1 => 'PHPStan\\Type\\Php\\TriggerErrorFunctionThrowTypeExtension',
     ),
     236 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\RandomIntFunctionReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\ArrayReverseFunctionReturnTypeExtension',
     ),
     237 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\VersionCompareFunctionDynamicReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\OpenSslCipherMethodsProvider',
     ),
     238 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\BcMathNumberOperatorTypeSpecifyingExtension',
+      1 => 'PHPStan\\Type\\Php\\RandomIntFunctionReturnTypeExtension',
     ),
     239 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\JsonThrowTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\VersionCompareFunctionDynamicReturnTypeExtension',
     ),
     240 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\GmpOperatorTypeSpecifyingExtension',
+      1 => 'PHPStan\\Type\\Php\\BcMathNumberOperatorTypeSpecifyingExtension',
     ),
     241 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\DomDocumentCreateElementDynamicReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\JsonThrowTypeExtension',
     ),
     242 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\ArraySliceFunctionReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\GmpOperatorTypeSpecifyingExtension',
     ),
     243 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\ParseStrParameterOutTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\DomDocumentCreateElementDynamicReturnTypeExtension',
     ),
     244 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\ConstantHelper',
+      1 => 'PHPStan\\Type\\Php\\ArraySliceFunctionReturnTypeExtension',
     ),
     245 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\CountFunctionTypeSpecifyingExtension',
+      1 => 'PHPStan\\Type\\Php\\ParseStrParameterOutTypeExtension',
     ),
     246 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\StrContainingTypeSpecifyingExtension',
+      1 => 'PHPStan\\Type\\Php\\ConstantHelper',
     ),
     247 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\ArrayChunkFunctionReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\CountFunctionTypeSpecifyingExtension',
     ),
     248 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\ArrayPopFunctionReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\StrContainingTypeSpecifyingExtension',
     ),
     249 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\DateTimeSubMethodThrowTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\ArrayChunkFunctionReturnTypeExtension',
     ),
     250 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\IsAFunctionTypeSpecifyingExtension',
+      1 => 'PHPStan\\Type\\Php\\ArrayPopFunctionReturnTypeExtension',
     ),
     251 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\CountCharsFunctionDynamicReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\DateTimeSubMethodThrowTypeExtension',
     ),
     252 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\MbFunctionsReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\IsAFunctionTypeSpecifyingExtension',
     ),
     253 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\ReflectionClassConstructorThrowTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\CountCharsFunctionDynamicReturnTypeExtension',
     ),
     254 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\StrSplitFunctionThrowTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\MbFunctionsReturnTypeExtension',
     ),
     255 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\IsSubclassOfFunctionTypeSpecifyingExtension',
+      1 => 'PHPStan\\Type\\Php\\ReflectionClassConstructorThrowTypeExtension',
     ),
     256 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\ArrayIntersectKeyFunctionReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\StrSplitFunctionThrowTypeExtension',
     ),
     257 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\AssertFunctionTypeSpecifyingExtension',
+      1 => 'PHPStan\\Type\\Php\\IsSubclassOfFunctionTypeSpecifyingExtension',
     ),
     258 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\DateFormatMethodReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\ArrayIntersectKeyFunctionReturnTypeExtension',
     ),
     259 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\ArrayFlipFunctionReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\AssertFunctionTypeSpecifyingExtension',
     ),
     260 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\BcMathStringOrNullReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\DateFormatMethodReturnTypeExtension',
     ),
     261 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\FilterFunctionsThrowTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\ArrayFlipFunctionReturnTypeExtension',
     ),
     262 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\ArraySpliceFunctionReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\BcMathStringOrNullReturnTypeExtension',
     ),
     263 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\StrRepeatFunctionReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\FilterFunctionsThrowTypeExtension',
     ),
     264 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\InArrayFunctionTypeSpecifyingExtension',
+      1 => 'PHPStan\\Type\\Php\\ArraySpliceFunctionReturnTypeExtension',
     ),
     265 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\ArrayFilterParameterClosureTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\StrRepeatFunctionReturnTypeExtension',
     ),
     266 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\IteratorToArrayFunctionReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\InArrayFunctionTypeSpecifyingExtension',
     ),
     267 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\CtypeDigitFunctionTypeSpecifyingExtension',
+      1 => 'PHPStan\\Type\\Php\\ArrayFilterParameterClosureTypeExtension',
     ),
     268 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\BcMathNumberUnaryOperatorTypeSpecifyingExtension',
+      1 => 'PHPStan\\Type\\Php\\IteratorToArrayFunctionReturnTypeExtension',
     ),
     269 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\SimpleXMLElementXpathMethodReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\CtypeDigitFunctionTypeSpecifyingExtension',
     ),
     270 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\GetClassDynamicReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\BcMathNumberUnaryOperatorTypeSpecifyingExtension',
     ),
     271 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\HrtimeFunctionReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\SimpleXMLElementXpathMethodReturnTypeExtension',
     ),
     272 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\ArrayCombineHelper',
+      1 => 'PHPStan\\Type\\Php\\GetClassDynamicReturnTypeExtension',
     ),
     273 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\FilterFunctionFlagsHelper',
+      1 => 'PHPStan\\Type\\Php\\HrtimeFunctionReturnTypeExtension',
     ),
     274 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\DateFormatFunctionReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\ArrayCombineHelper',
     ),
     275 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\MethodExistsTypeSpecifyingExtension',
+      1 => 'PHPStan\\Type\\Php\\FilterFunctionFlagsHelper',
     ),
     276 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\MbConvertEncodingFunctionReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\DateFormatFunctionReturnTypeExtension',
     ),
     277 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\CompactFunctionReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\MethodExistsTypeSpecifyingExtension',
     ),
     278 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\GetDebugTypeFunctionReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\MbConvertEncodingFunctionReturnTypeExtension',
     ),
     279 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\CountFunctionReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\CompactFunctionReturnTypeExtension',
     ),
     280 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\NumberFormatFunctionDynamicReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\GetDebugTypeFunctionReturnTypeExtension',
     ),
     281 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\DsMapDynamicReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\CountFunctionReturnTypeExtension',
     ),
     282 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\IsArrayFunctionTypeSpecifyingExtension',
+      1 => 'PHPStan\\Type\\Php\\NumberFormatFunctionDynamicReturnTypeExtension',
     ),
     283 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\ReflectionFunctionConstructorThrowTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\DsMapDynamicReturnTypeExtension',
     ),
     284 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\ArrayCurrentDynamicReturnTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\IsArrayFunctionTypeSpecifyingExtension',
     ),
     285 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\ClassExistsFunctionTypeSpecifyingExtension',
+      1 => 'PHPStan\\Type\\Php\\ReflectionFunctionConstructorThrowTypeExtension',
     ),
     286 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\ArrayFindParameterClosureTypeExtension',
+      1 => 'PHPStan\\Type\\Php\\ArrayCurrentDynamicReturnTypeExtension',
     ),
     287 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Php\\DateFunctionReturnTypeHelper',
+      1 => 'PHPStan\\Type\\Php\\ClassExistsFunctionTypeSpecifyingExtension',
     ),
     288 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\FileTypeMapper',
+      1 => 'PHPStan\\Type\\Php\\ArrayFindParameterClosureTypeExtension',
     ),
     289 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\UnaryOperatorTypeSpecifyingExtensionRegistry',
+      1 => 'PHPStan\\Type\\Php\\DateFunctionReturnTypeHelper',
     ),
     290 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Type\\Constant\\OversizedArrayBuilder',
+      1 => 'PHPStan\\Type\\FileTypeMapper',
     ),
     291 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Analyser\\Generics\\TemplateArgumentObserver',
+      1 => 'PHPStan\\Type\\UnaryOperatorTypeSpecifyingExtensionRegistry',
     ),
     292 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Analyser\\Generics\\TemplateArgumentResolver',
+      1 => 'PHPStan\\Type\\Constant\\OversizedArrayBuilder',
     ),
     293 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Analyser\\Generics\\ClosureSignatureInference',
+      1 => 'PHPStan\\Analyser\\Generics\\TemplateArgumentObserver',
     ),
     294 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Analyser\\Generics\\StaticVariableInference',
+      1 => 'PHPStan\\Analyser\\Generics\\TemplateArgumentResolver',
     ),
     295 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Analyser\\PhpDocsResolver',
+      1 => 'PHPStan\\Analyser\\Generics\\ClosureSignatureInference',
     ),
     296 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Analyser\\NodeScopeResolver',
+      1 => 'PHPStan\\Analyser\\Generics\\StaticVariableInference',
     ),
     297 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Analyser\\ScopeFactory',
+      1 => 'PHPStan\\Analyser\\PhpDocsResolver',
     ),
     298 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Analyser\\FileAnalyser',
+      1 => 'PHPStan\\Analyser\\NodeScopeResolver',
     ),
     299 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Analyser\\RuleErrorTransformer',
+      1 => 'PHPStan\\Analyser\\ScopeFactory',
     ),
     300 => array (
       0 => array (
       ),
-      1 => 'PHPStan\\Analyser\\StatementsHandler',
+      1 => 'PHPStan\\Analyser\\FileAnalyser',
     ),
     301 => array (
+      0 => array (
+      ),
+      1 => 'PHPStan\\Analyser\\RuleErrorTransformer',
+    ),
+    302 => array (
+      0 => array (
+      ),
+      1 => 'PHPStan\\Analyser\\StatementsHandler',
+    ),
+    303 => array (
       0 => array (
         'name' => 'typeSpecifier',
         'factory' => '@typeSpecifierFactory::create',
       ),
       1 => 'PHPStan\\Analyser\\TypeSpecifier',
     ),
-    302 => array (
+    304 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\AnalyserResultFinalizer',
     ),
-    303 => array (
+    305 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\Ignore\\UnmatchedIgnoreFixer',
     ),
-    304 => array (
+    306 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\Ignore\\IgnoredErrorHelper',
     ),
-    305 => array (
+    307 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\Ignore\\LineIgnoreFixer',
     ),
-    306 => array (
+    308 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\Ignore\\IgnoreLexer',
     ),
-    307 => array (
+    309 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\Ignore\\IgnoreErrorsConfigFixer',
     ),
-    308 => array (
+    310 => array (
       0 => array (
         'name' => 'typeSpecifierFactory',
       ),
       1 => 'PHPStan\\Analyser\\TypeSpecifierFactory',
     ),
-    309 => array (
+    311 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ValueDependencyCollector',
     ),
-    310 => array (
+    312 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\StmtHandler\\ClassMethodHandler',
     ),
-    311 => array (
+    313 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\StmtHandler\\ExpressionHandler',
     ),
-    312 => array (
+    314 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\StmtHandler\\ClassLikeHandler',
     ),
-    313 => array (
+    315 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\StmtHandler\\ForHandler',
     ),
-    314 => array (
+    316 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\StmtHandler\\DoWhileHandler',
     ),
-    315 => array (
+    317 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\StmtHandler\\ConstHandler',
     ),
-    316 => array (
+    318 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\StmtHandler\\DeclareHandler',
     ),
-    317 => array (
+    319 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\StmtHandler\\EnumCaseHandler',
     ),
-    318 => array (
+    320 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\StmtHandler\\BreakContinueHandler',
     ),
-    319 => array (
+    321 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\StmtHandler\\TryCatchHandler',
     ),
-    320 => array (
+    322 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\StmtHandler\\GotoHandler',
     ),
-    321 => array (
+    323 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\StmtHandler\\ForeachHandler',
     ),
-    322 => array (
+    324 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\StmtHandler\\GlobalHandler',
     ),
-    323 => array (
+    325 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\StmtHandler\\ClassConstHandler',
     ),
-    324 => array (
+    326 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\StmtHandler\\StaticVariableHandler',
     ),
-    325 => array (
+    327 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\StmtHandler\\TraitHandler',
     ),
-    326 => array (
+    328 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\StmtHandler\\EchoHandler',
     ),
-    327 => array (
+    329 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\StmtHandler\\UnsetHandler',
     ),
-    328 => array (
+    330 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\StmtHandler\\TraitUseHandler',
     ),
-    329 => array (
+    331 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\StmtHandler\\FunctionHandler',
     ),
-    330 => array (
+    332 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\StmtHandler\\UseHandler',
     ),
-    331 => array (
+    333 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\StmtHandler\\WhileHandler',
     ),
-    332 => array (
+    334 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\StmtHandler\\IfHandler',
     ),
-    333 => array (
+    335 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\StmtHandler\\NopHandler',
     ),
-    334 => array (
+    336 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\StmtHandler\\ReturnHandler',
     ),
-    335 => array (
+    337 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\StmtHandler\\SwitchHandler',
     ),
-    336 => array (
+    338 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\StmtHandler\\PropertyHandler',
     ),
-    337 => array (
+    339 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\StmtHandler\\LabelHandler',
     ),
-    338 => array (
+    340 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\StmtHandler\\GroupUseHandler',
     ),
-    339 => array (
+    341 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\StmtHandler\\InlineHtmlHandler',
     ),
-    340 => array (
+    342 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\StmtHandler\\NamespaceHandler',
     ),
-    341 => array (
+    343 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\StmtHandler\\BlockHandler',
     ),
-    342 => array (
+    344 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\VarAnnotationProcessor',
     ),
-    343 => array (
+    345 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\CalledMethodProcessor',
     ),
-    344 => array (
+    346 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ParametersProcessor',
     ),
-    345 => array (
+    347 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\AttributesHandler',
     ),
-    346 => array (
+    348 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\DeprecatedAttributeResolver',
     ),
-    347 => array (
+    349 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\RicherScopeGetTypeHelper',
     ),
-    348 => array (
+    350 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\LocalIgnoresProcessor',
     ),
-    349 => array (
+    351 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\ShellExecHandler',
     ),
-    350 => array (
+    352 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\CastHandler',
     ),
-    351 => array (
+    353 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\BitwiseNotHandler',
     ),
-    352 => array (
+    354 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\ArrowFunctionHandler',
     ),
-    353 => array (
+    355 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\PostIncHandler',
     ),
-    354 => array (
+    356 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\ArrayDimFetchHandler',
     ),
-    355 => array (
+    357 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\ConstFetchHandler',
     ),
-    356 => array (
+    358 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\EmptyHandler',
     ),
-    357 => array (
+    359 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\PreIncHandler',
     ),
-    358 => array (
+    360 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\TernaryHandler',
     ),
-    359 => array (
+    361 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\EvalHandler',
     ),
-    360 => array (
+    362 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\InterpolatedStringHandler',
     ),
-    361 => array (
+    363 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\IncludeHandler',
     ),
-    362 => array (
+    364 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\StaticPropertyFetchHandler',
     ),
-    363 => array (
+    365 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\BooleanAndHandler',
     ),
-    364 => array (
+    366 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\YieldFromHandler',
     ),
-    365 => array (
+    367 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\PropertyFetchHandler',
     ),
-    366 => array (
+    368 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\NullsafeMethodCallHandler',
     ),
-    367 => array (
+    369 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\BinaryOpHandler',
     ),
-    368 => array (
+    370 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\PipeHandler',
     ),
-    369 => array (
+    371 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\InstanceofHandler',
     ),
-    370 => array (
+    372 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\UnaryPlusHandler',
     ),
-    371 => array (
+    373 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\YieldHandler',
     ),
-    372 => array (
+    374 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\MethodCallHandler',
     ),
-    373 => array (
+    375 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\MatchHandler',
     ),
-    374 => array (
+    376 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\ClassConstFetchHandler',
     ),
-    375 => array (
+    377 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\AssignHandler',
     ),
-    376 => array (
+    378 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\CastStringHandler',
     ),
-    377 => array (
+    379 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\ErrorSuppressHandler',
     ),
-    378 => array (
+    380 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\PostDecHandler',
     ),
-    379 => array (
+    381 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\CloneHandler',
     ),
-    380 => array (
+    382 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\Virtual\\MethodCallableNodeHandler',
     ),
-    381 => array (
+    383 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\Virtual\\StaticMethodCallableNodeHandler',
     ),
-    382 => array (
+    384 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\Virtual\\InstantiationCallableNodeHandler',
     ),
-    383 => array (
+    385 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\Virtual\\ExistingArrayDimFetchHandler',
     ),
-    384 => array (
+    386 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\Virtual\\IssetExprHandler',
     ),
-    385 => array (
+    387 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\Virtual\\NativeTypeExprHandler',
     ),
-    386 => array (
+    388 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\Virtual\\UnsetOffsetExprHandler',
     ),
-    387 => array (
+    389 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\Virtual\\SetExistingOffsetValueTypeExprHandler',
     ),
-    388 => array (
+    390 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\Virtual\\FunctionCallableNodeHandler',
     ),
-    389 => array (
+    391 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\Virtual\\AlwaysRememberedExprHandler',
     ),
-    390 => array (
+    392 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\Virtual\\TypeExprHandler',
     ),
-    391 => array (
+    393 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\Virtual\\SetOffsetValueTypeExprHandler',
     ),
-    392 => array (
+    394 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\ArrayHandler',
     ),
-    393 => array (
+    395 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\PrintHandler',
     ),
-    394 => array (
+    396 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\StaticCallHandler',
     ),
-    395 => array (
+    397 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\PreDecHandler',
     ),
-    396 => array (
+    398 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\BooleanNotHandler',
     ),
-    397 => array (
+    399 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\VariableHandler',
     ),
-    398 => array (
+    400 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\AssignOpHandler',
     ),
-    399 => array (
+    401 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\ScalarHandler',
     ),
-    400 => array (
+    402 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\FuncCallHandler',
     ),
-    401 => array (
+    403 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\ExitHandler',
     ),
-    402 => array (
+    404 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\NewHandler',
     ),
-    403 => array (
+    405 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\CoalesceHandler',
     ),
-    404 => array (
+    406 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\BooleanOrHandler',
     ),
-    405 => array (
+    407 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\IssetHandler',
     ),
-    406 => array (
+    408 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\Helper\\FuncCallScopeEffectsHelper',
     ),
-    407 => array (
+    409 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\Helper\\MethodCallReturnTypeHelper',
     ),
-    408 => array (
+    410 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\Helper\\DynamicReturnTypeStoragePrimer',
     ),
-    409 => array (
+    411 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\Helper\\ForeachEmptyOrObjectNarrowingHelper',
     ),
-    410 => array (
+    412 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\Helper\\VirtualExprResultHelper',
     ),
-    411 => array (
+    413 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\Helper\\ClosureParameterResolver',
     ),
-    412 => array (
+    414 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\Helper\\DefaultNarrowingHelper',
     ),
-    413 => array (
+    415 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\Helper\\ClosureTypeResolver',
     ),
-    414 => array (
+    416 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\Helper\\CoalesceCompositionHelper',
     ),
-    415 => array (
+    417 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\Helper\\ImplicitToStringCallHelper',
     ),
-    416 => array (
+    418 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\Helper\\ContextualClosureParameterResolver',
     ),
-    417 => array (
+    419 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\Helper\\ConditionalExpressionHolderHelper',
     ),
-    418 => array (
+    420 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\Helper\\IdenticalNarrowingHelper',
     ),
-    419 => array (
+    421 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\Helper\\EarlyTerminatingCallHelper',
     ),
-    420 => array (
+    422 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\Helper\\NonNullabilityHelper',
     ),
-    421 => array (
+    423 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\Helper\\OutputBufferHelper',
     ),
-    422 => array (
+    424 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\Helper\\CountNarrowingHelper',
     ),
-    423 => array (
+    425 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\Helper\\MethodThrowPointHelper',
     ),
-    424 => array (
+    426 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\Helper\\BooleanNarrowingHelper',
     ),
-    425 => array (
+    427 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\Helper\\IncDecTypeHelper',
     ),
-    426 => array (
+    428 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\ThrowHandler',
     ),
-    427 => array (
+    429 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\NullsafePropertyFetchHandler',
     ),
-    428 => array (
+    430 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\ClosureHandler',
     ),
-    429 => array (
+    431 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ExprHandler\\UnaryMinusHandler',
     ),
-    430 => array (
+    432 => array (
       0 => array (
         'as' => 'PHPStan\\Analyser\\DeclarationDependencyTracker',
       ),
       1 => 'PHPStan\\Analyser\\ValueDependencyDeclarationDependencyTracker',
     ),
-    431 => array (
+    433 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\PropertyHooksProcessor',
     ),
-    432 => array (
+    434 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ArgumentsHandler',
     ),
-    433 => array (
+    435 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\Analyser',
     ),
-    434 => array (
+    436 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ConstantResolverFactory',
     ),
-    435 => array (
+    437 => array (
       0 => array (
         'factory' => '@PHPStan\\Analyser\\ConstantResolverFactory::create',
       ),
       1 => 'PHPStan\\Analyser\\ConstantResolver',
     ),
-    436 => array (
+    438 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\PropertyHookThrowPointsResolver',
     ),
-    437 => array (
+    439 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ResultCache\\ClassResultCacheValueExtension',
     ),
-    438 => array (
+    440 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ResultCache\\DirectoryResultCacheValueExtension',
     ),
-    439 => array (
+    441 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ResultCache\\ResultCacheClearer',
     ),
-    440 => array (
+    442 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ResultCache\\FileResultCacheValueExtension',
     ),
-    441 => array (
+    443 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Analyser\\ClosureProcessor',
     ),
-    442 => array (
+    444 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Neon\\Printer',
     ),
-    443 => array (
+    445 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\Generics\\VarianceCheck',
     ),
-    444 => array (
+    446 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\Generics\\CrossCheckInterfacesHelper',
     ),
-    445 => array (
+    447 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\Generics\\GenericAncestorsCheck',
     ),
-    446 => array (
+    448 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\Generics\\TemplateTypeCheck',
     ),
-    447 => array (
+    449 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\Generics\\GenericObjectTypeCheck',
     ),
-    448 => array (
+    450 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\Generics\\MethodTagTemplateTypeCheck',
     ),
-    449 => array (
+    451 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\FunctionCallParametersCheck',
     ),
-    450 => array (
+    452 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\NonStringableDynamicAccessCheck',
     ),
-    451 => array (
+    453 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\PhpDoc\\ConditionalReturnTypeRuleHelper',
     ),
-    452 => array (
+    454 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\PhpDoc\\VarTagTypeRuleHelper',
     ),
-    453 => array (
+    455 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\PhpDoc\\GenericCallableRuleHelper',
     ),
-    454 => array (
+    456 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\PhpDoc\\RequireExtendsCheck',
     ),
-    455 => array (
+    457 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\PhpDoc\\UnresolvableTypeHelper',
     ),
-    456 => array (
+    458 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\PhpDoc\\AssertRuleHelper',
     ),
-    457 => array (
+    459 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\PhpDoc\\IncompatiblePhpDocTypeCheck',
     ),
-    458 => array (
+    460 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\ClassCaseSensitivityCheck',
     ),
-    459 => array (
+    461 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\Methods\\MethodVisibilityComparisonHelper',
     ),
-    460 => array (
+    462 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\Methods\\MethodCallCheck',
     ),
-    461 => array (
+    463 => array (
       0 => array (
         'autoTag' => false,
       ),
       1 => 'PHPStan\\Rules\\Methods\\MethodSignatureRule',
     ),
-    462 => array (
+    464 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\Methods\\StaticMethodCallCheck',
     ),
-    463 => array (
+    465 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\Methods\\MethodPrototypeFinder',
     ),
-    464 => array (
+    466 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\Methods\\ParentMethodHelper',
     ),
-    465 => array (
+    467 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\Methods\\MethodParameterComparisonHelper',
     ),
-    466 => array (
+    468 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\RuleLevelHelper',
     ),
-    467 => array (
+    469 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\Playground\\NeverRuleHelper',
     ),
-    468 => array (
+    470 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\FunctionReturnTypeCheck',
     ),
-    469 => array (
+    471 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\ParameterCastableToStringCheck',
     ),
-    470 => array (
+    472 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\Classes\\MixinCheck',
     ),
-    471 => array (
+    473 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\Classes\\PropertyTagCheck',
     ),
-    472 => array (
+    474 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\Classes\\LocalTypeAliasesCheck',
     ),
-    473 => array (
+    475 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\Classes\\ConsistentConstructorHelper',
     ),
-    474 => array (
+    476 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\Classes\\DuplicateDeclarationHelper',
     ),
-    475 => array (
+    477 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\Classes\\MethodTagCheck',
     ),
-    476 => array (
+    478 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\MissingTypehintCheck',
     ),
-    477 => array (
+    479 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\NullsafeCheck',
     ),
-    478 => array (
+    480 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\TooWideTypehints\\TooWideParameterOutTypeCheck',
     ),
-    479 => array (
+    481 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\TooWideTypehints\\TooWideTypeCheck',
     ),
-    480 => array (
+    482 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\Exceptions\\MissingCheckedExceptionInThrowsCheck',
     ),
-    481 => array (
+    483 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\Exceptions\\TooWideThrowTypeCheck',
     ),
-    482 => array (
+    484 => array (
       0 => array (
         'as' => 'PHPStan\\Rules\\Exceptions\\DefaultExceptionTypeResolver',
       ),
       1 => 'PHPStan\\Rules\\Exceptions\\DefaultExceptionTypeResolver',
     ),
-    483 => array (
+    485 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\RestrictedUsage\\RestrictedStaticMethodCallableUsageRule',
     ),
-    484 => array (
+    486 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\RestrictedUsage\\RestrictedFunctionUsageRule',
     ),
-    485 => array (
+    487 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\RestrictedUsage\\RestrictedStaticPropertyUsageRule',
     ),
-    486 => array (
+    488 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\RestrictedUsage\\RestrictedMethodUsageRule',
     ),
-    487 => array (
+    489 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\RestrictedUsage\\RestrictedFunctionCallableUsageRule',
     ),
-    488 => array (
+    490 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\RestrictedUsage\\RestrictedStaticMethodUsageRule',
     ),
-    489 => array (
+    491 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\RestrictedUsage\\RestrictedMethodCallableUsageRule',
     ),
-    490 => array (
+    492 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\RestrictedUsage\\RestrictedUsageOfDeprecatedStringCastRule',
     ),
-    491 => array (
+    493 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\RestrictedUsage\\RestrictedPropertyUsageRule',
     ),
-    492 => array (
+    494 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\RestrictedUsage\\RestrictedClassConstantUsageRule',
     ),
-    493 => array (
+    495 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\UnusedParametersCheck',
     ),
-    494 => array (
+    496 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\InternalTag\\RestrictedInternalUsageHelper',
     ),
-    495 => array (
+    497 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\IssetCheck',
     ),
-    496 => array (
+    498 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\Properties\\AccessPropertiesCheck',
     ),
-    497 => array (
+    499 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\Properties\\AccessStaticPropertiesCheck',
     ),
-    498 => array (
+    500 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\Properties\\PropertyDescriptor',
     ),
-    499 => array (
+    501 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\Properties\\PropertyReflectionFinder',
     ),
-    500 => array (
+    502 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\DeadCode\\PossiblyPureCallTransitivePurityResolver',
     ),
-    501 => array (
+    503 => array (
       0 => array (
         'name' => 'registry',
         'as' => 'PHPStan\\Rules\\Registry',
       ),
       1 => 'PHPStan\\Rules\\LazyRegistry',
     ),
-    502 => array (
+    504 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\Variables\\ParameterOutTypeCheck',
     ),
-    503 => array (
+    505 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\Arrays\\NonexistentOffsetInArrayDimFetchCheck',
     ),
-    504 => array (
+    506 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\Api\\ApiRuleHelper',
     ),
-    505 => array (
+    507 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\ParameterClosureTypeHelper',
     ),
-    506 => array (
+    508 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\Comparison\\ConstantConditionInTraitHelper',
     ),
-    507 => array (
+    509 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\Comparison\\ImpossibleCheckTypeHelper',
     ),
-    508 => array (
+    510 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\Comparison\\ConstantConditionRuleHelper',
     ),
-    509 => array (
+    511 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\Comparison\\FunctionCallConstantConditionHelper',
     ),
-    510 => array (
+    512 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\ClassNameCheck',
     ),
-    511 => array (
+    513 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\AttributesCheck',
     ),
-    512 => array (
+    514 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\ClassForbiddenNameCheck',
     ),
-    513 => array (
+    515 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\FunctionDefinitionCheck',
     ),
-    514 => array (
+    516 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\Pure\\FunctionPurityCheck',
     ),
-    515 => array (
+    517 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\Debug\\DumpPhpDocTypeRule',
     ),
-    516 => array (
+    518 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\Debug\\DumpNativeTypeRule',
     ),
-    517 => array (
+    519 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\Debug\\DebugScopeRule',
     ),
-    518 => array (
+    520 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\Debug\\DumpTypeRule',
     ),
-    519 => array (
+    521 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Rules\\Debug\\FileAssertRule',
     ),
-    520 => array (
+    522 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Command\\AnalyserRunner',
     ),
-    521 => array (
+    523 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Command\\FixerWorkerRunner',
     ),
-    522 => array (
+    524 => array (
       0 => array (
         'name' => 'errorFormatter.junit',
       ),
       1 => 'PHPStan\\Command\\ErrorFormatter\\JunitErrorFormatter',
     ),
-    523 => array (
+    525 => array (
       0 => array (
         'name' => 'errorFormatter.raw',
       ),
       1 => 'PHPStan\\Command\\ErrorFormatter\\RawErrorFormatter',
     ),
-    524 => array (
+    526 => array (
       0 => array (
         'name' => 'errorFormatter.teamcity',
       ),
       1 => 'PHPStan\\Command\\ErrorFormatter\\TeamcityErrorFormatter',
     ),
-    525 => array (
+    527 => array (
       0 => array (
         'name' => 'errorFormatter.table',
       ),
       1 => 'PHPStan\\Command\\ErrorFormatter\\TableErrorFormatter',
     ),
-    526 => array (
+    528 => array (
       0 => array (
         'as' => 'PHPStan\\Command\\ErrorFormatter\\CiDetectedErrorFormatter',
       ),
       1 => 'PHPStan\\Command\\ErrorFormatter\\CiDetectedErrorFormatter',
     ),
-    527 => array (
+    529 => array (
       0 => array (
         'name' => 'errorFormatter.checkstyle',
       ),
       1 => 'PHPStan\\Command\\ErrorFormatter\\CheckstyleErrorFormatter',
     ),
-    528 => array (
+    530 => array (
       0 => array (
         'name' => 'errorFormatter.github',
       ),
       1 => 'PHPStan\\Command\\ErrorFormatter\\GithubErrorFormatter',
     ),
-    529 => array (
+    531 => array (
       0 => array (
         'name' => 'errorFormatter.gitlab',
       ),
       1 => 'PHPStan\\Command\\ErrorFormatter\\GitlabErrorFormatter',
     ),
-    530 => array (
+    532 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Command\\BootstrapFilesRunner',
     ),
-    531 => array (
+    533 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Command\\AnalyseApplication',
     ),
-    532 => array (
+    534 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Command\\Neon2Attributes\\PhpClassAttributesWriter',
     ),
-    533 => array (
+    535 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Command\\Neon2Attributes\\Neon2AttributesMigrator',
     ),
-    534 => array (
+    536 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Command\\FixerApplication',
     ),
-    535 => array (
+    537 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Fixable\\PhpDoc\\PhpDocEditor',
     ),
-    536 => array (
+    538 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Fixable\\ErrorFixer',
     ),
-    537 => array (
+    539 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Fixable\\Patcher',
     ),
-    538 => array (
+    540 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Node\\Printer\\ExprPrinter',
     ),
-    539 => array (
+    541 => array (
       0 => array (
         'as' => 'PHPStan\\Node\\Printer\\Printer',
       ),
       1 => 'PHPStan\\Node\\Printer\\Printer',
     ),
-    540 => array (
+    542 => array (
       0 => array (
       ),
       1 => 'PHPStan\\DependencyInjection\\DerivativeContainerFactory',
     ),
-    541 => array (
+    543 => array (
       0 => array (
         'as' => 'PHPStan\\DependencyInjection\\Nette\\NetteContainer',
       ),
       1 => 'PHPStan\\DependencyInjection\\Nette\\NetteContainer',
     ),
-    542 => array (
+    544 => array (
       0 => array (
         'as' => 'PHPStan\\DependencyInjection\\Container',
       ),
       1 => 'PHPStan\\DependencyInjection\\MemoizingContainer',
     ),
-    543 => array (
+    545 => array (
       0 => array (
         'as' => 'PHPStan\\DependencyInjection\\Reflection\\ClassReflectionExtensionRegistryProvider',
       ),
       1 => 'PHPStan\\DependencyInjection\\Reflection\\LazyClassReflectionExtensionRegistryProvider',
     ),
-    544 => array (
+    546 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Process\\CpuCoreCounter',
     ),
-    545 => array (
+    547 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Process\\Restart\\RestartDiagnoseExtension',
     ),
-    546 => array (
+    548 => array (
       0 => array (
         'factory' => '@PHPStan\\Reflection\\SignatureMap\\SignatureMapProviderFactory::create',
       ),
       1 => 'PHPStan\\Reflection\\SignatureMap\\SignatureMapProvider',
     ),
-    547 => array (
+    549 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Reflection\\SignatureMap\\NativeFunctionReflectionProvider',
     ),
-    548 => array (
+    550 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Reflection\\SignatureMap\\SignatureMapProviderFactory',
     ),
-    549 => array (
+    551 => array (
       0 => array (
         'as' => 'PHPStan\\Reflection\\SignatureMap\\Php8SignatureMapProvider',
       ),
       1 => 'PHPStan\\Reflection\\SignatureMap\\Php8SignatureMapProvider',
     ),
-    550 => array (
+    552 => array (
       0 => array (
         'as' => 'PHPStan\\Reflection\\SignatureMap\\FunctionSignatureMapProvider',
       ),
       1 => 'PHPStan\\Reflection\\SignatureMap\\FunctionSignatureMapProvider',
     ),
-    551 => array (
+    553 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Reflection\\SignatureMap\\SignatureMapParser',
     ),
-    552 => array (
+    554 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Reflection\\BetterReflection\\SourceLocator\\SymbolFinderInFiles',
     ),
-    553 => array (
+    555 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Reflection\\BetterReflection\\SourceLocator\\PreForkDirectorySymbolScanner',
     ),
-    554 => array (
+    556 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Reflection\\BetterReflection\\SourceLocator\\OptimizedDirectorySourceLocatorRepository',
     ),
-    555 => array (
+    557 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Reflection\\BetterReflection\\SourceLocator\\ComposerJsonAndInstalledJsonSourceLocatorMaker',
     ),
-    556 => array (
+    558 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Reflection\\BetterReflection\\SourceLocator\\FileNodesFetcher',
     ),
-    557 => array (
+    559 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Reflection\\BetterReflection\\SourceLocator\\OptimizedDirectorySourceLocatorFactory',
     ),
-    558 => array (
+    560 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Reflection\\BetterReflection\\SourceLocator\\PhpFileCleaner',
     ),
-    559 => array (
+    561 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Reflection\\BetterReflection\\SourceLocator\\BootstrapAutoloaderExceptionReporter',
     ),
-    560 => array (
+    562 => array (
       0 => array (
         'autoTag' => false,
       ),
       1 => 'PHPStan\\Reflection\\BetterReflection\\SourceLocator\\CachingVisitor',
     ),
-    561 => array (
+    563 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Reflection\\BetterReflection\\SourceLocator\\OptimizedSingleFileSourceLocatorRepository',
     ),
-    562 => array (
+    564 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Reflection\\BetterReflection\\BetterReflectionSourceLocatorFactory',
     ),
-    563 => array (
+    565 => array (
       0 => array (
         'name' => 'betterReflectionReflector',
         'as' => 'PHPStan\\BetterReflection\\Reflector\\Reflector',
       ),
       1 => 'PHPStan\\Reflection\\BetterReflection\\Reflector\\MemoizingReflector',
     ),
-    564 => array (
+    566 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Reflection\\BetterReflection\\SourceStubber\\PhpStormStubsSourceStubberFactory',
     ),
-    565 => array (
+    567 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Reflection\\BetterReflection\\SourceStubber\\ReflectionSourceStubberFactory',
     ),
-    566 => array (
+    568 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Reflection\\BetterReflection\\SourceStubber\\ExtensionVersionProvider',
     ),
-    567 => array (
+    569 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Reflection\\BetterReflection\\Type\\AdapterReflectionEnumDynamicReturnTypeExtension',
     ),
-    568 => array (
+    570 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Reflection\\ConstructorsHelper',
     ),
-    569 => array (
+    571 => array (
       0 => array (
         'autoTag' => false,
       ),
       1 => 'PHPStan\\Reflection\\Mixin\\MixinPropertiesClassReflectionExtension',
     ),
-    570 => array (
+    572 => array (
       0 => array (
         'autoTag' => false,
       ),
       1 => 'PHPStan\\Reflection\\Mixin\\MixinMethodsClassReflectionExtension',
     ),
-    571 => array (
+    573 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Reflection\\ParameterAllowedConstantsMapProvider',
     ),
-    572 => array (
+    574 => array (
       0 => array (
         'autoTag' => false,
       ),
       1 => 'PHPStan\\Reflection\\Php\\UniversalObjectCratesClassReflectionExtension',
     ),
-    573 => array (
+    575 => array (
       0 => array (
         'autoTag' => false,
       ),
       1 => 'PHPStan\\Reflection\\Php\\Soap\\SoapClientMethodsClassReflectionExtension',
     ),
-    574 => array (
+    576 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Reflection\\Php\\EnumAllowedSubTypesClassReflectionExtension',
     ),
-    575 => array (
+    577 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Reflection\\Php\\PhpClassReflectionExtension',
     ),
-    576 => array (
+    578 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Reflection\\Php\\SealedAllowedSubTypesClassReflectionExtension',
     ),
-    577 => array (
+    579 => array (
       0 => array (
         'autoTag' => false,
       ),
       1 => 'PHPStan\\Reflection\\Annotations\\AnnotationsMethodsClassReflectionExtension',
     ),
-    578 => array (
+    580 => array (
       0 => array (
         'autoTag' => false,
       ),
       1 => 'PHPStan\\Reflection\\Annotations\\AnnotationsPropertiesClassReflectionExtension',
     ),
-    579 => array (
+    581 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Reflection\\Deprecation\\DeprecationProvider',
     ),
-    580 => array (
+    582 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Reflection\\AttributeReflectionFactory',
     ),
-    581 => array (
+    583 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Reflection\\RequireExtension\\RequireExtendsPropertiesClassReflectionExtension',
     ),
-    582 => array (
+    584 => array (
       0 => array (
         'autoTag' => false,
       ),
       1 => 'PHPStan\\Reflection\\RequireExtension\\RequireExtendsMethodsClassReflectionExtension',
     ),
-    583 => array (
+    585 => array (
       0 => array (
         'as' => 'PHPStan\\Reflection\\ReflectionProvider\\ReflectionProviderProvider',
       ),
       1 => 'PHPStan\\Reflection\\ReflectionProvider\\LazyReflectionProviderProvider',
     ),
-    584 => array (
+    586 => array (
       0 => array (
         'name' => 'reflectionProviderFactory',
       ),
       1 => 'PHPStan\\Reflection\\ReflectionProvider\\ReflectionProviderFactory',
     ),
-    585 => array (
+    587 => array (
       0 => array (
       ),
       1 => 'PHPStan\\Reflection\\InitializerExprTypeResolver',
