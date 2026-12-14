@@ -5,4 +5,4 @@
 // activates: the short SHA of the last commit touching turbo-ext/src (null
 // without a git checkout to read it from).
 
-return 'b777152';
+return 'eea09a9';
